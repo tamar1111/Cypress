@@ -1,6 +1,6 @@
 name: Cypress E2E Tests
 
-# 🔥 HARD MODE H4 (+10): ყოველ push-ზე ტესტები ავტომატურად ეშვება.
+# HARD MODE H4 ყოველ push-ზე ტესტები ავტომატურად ეშვება
 
 on:
   push:
