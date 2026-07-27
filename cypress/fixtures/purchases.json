@@ -1,0 +1,21 @@
+[
+  {
+    "scenario": "შესყიდვა 1 — ერთი პროდუქტი (backpack)",
+    "products": ["sauce-labs-backpack"],
+    "checkout": { "firstName": "Tamar", "lastName": "Ulu", "zip": "555" }
+  },
+  {
+    "scenario": "შესყიდვა 2 — ორი პროდუქტი (bike-light + t-shirt)",
+    "products": ["sauce-labs-bike-light", "sauce-labs-bolt-t-shirt"],
+    "checkout": { "firstName": "Giorgi", "lastName": "Ulumbelahsvili", "zip": "6677" }
+  },
+  {
+    "scenario": "შესყიდვა 3 — სამი პროდუქტი (backpack + fleece jacket + onesie)",
+    "products": [
+      "sauce-labs-backpack",
+      "sauce-labs-fleece-jacket",
+      "sauce-labs-onesie"
+    ],
+    "checkout": { "firstName": "Teo", "lastName": "Ulumbelashvili", "zip": "2222" }
+  }
+]

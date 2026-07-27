@@ -1,0 +1,27 @@
+{
+  "valid": {
+    "firstName": "Tamar",
+    "lastName": "Ulumbelashvili",
+    "zip": "5555"
+  },
+  "invalidCases": [
+    {
+      "scenario": "ცარიელი First Name",
+      "firstName": "",
+      "lastName": "Ulu",
+      "zip": "5657",
+      "expectedError": "First Name is required"
+    },
+    {
+      "scenario": "ცარიელი Postal Code",
+      "firstName": "Tako",
+      "lastName": "Ulu",
+      "zip": "",
+      "expectedError": "Postal Code is required"
+    }
+  ],
+  "fullFlowProducts": [
+    "sauce-labs-backpack",
+    "sauce-labs-bike-light"
+  ]
+}
